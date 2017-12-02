@@ -1,6 +1,6 @@
 # Table of Contents
-* HTTP Live FLV
-  * flv_live
+* [HTTP Live FLV](https://github.com/winshining/nginx-http-flv-module/wiki/Directives#http-live-flv)
+  * [flv_live](https://github.com/winshining/nginx-http-flv-module/wiki/Directives#flv_live)
   * chunked
 * GOP Cache
   * gop_cache
