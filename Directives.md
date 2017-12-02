@@ -1,6 +1,6 @@
 # Table of Contents
-* [HTTP Live FLV](https://github.com/winshining/nginx-http-flv-module/wiki/Directives#http-live-flv)
-  * [flv_live](https://github.com/winshining/nginx-http-flv-module/wiki/Directives#flv_live)
+* [HTTP Live FLV](#http-live-flv)
+  * [flv_live](#flv_live)
   * chunked
 * GOP Cache
   * gop_cache
@@ -12,8 +12,7 @@
   * proxy_pass
   * upstream
 ## HTTP Live FLV
+#### flv_live
 
-### flv_live
-
-Syntax: flv_live on|off
-Context: location
+Syntax: `flv_live on|off`
+Context: `location`
