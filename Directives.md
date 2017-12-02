@@ -1,7 +1,7 @@
 # Table of Contents
 * [HTTP Live FLV](#http-live-flv)
     * [flv_live](#flv_live)
-    * chunked
+    * [chunked](#chunked)
 * GOP Cache
     * gop_cache
 * Pure Audio Threshold
@@ -22,3 +22,8 @@ Enable playing live flv stream in this location.
         flv_live on;
     }
 
+#### chunked
+
+Syntax: `chunked on|off`  
+Context: `location`  
+Add 'Transfer-Encoding: chunked' HTTP header when sending response to the player and enable chunked transmission.
