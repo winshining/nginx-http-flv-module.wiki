@@ -4,7 +4,7 @@ HTTP FLV module is a HTTP module that supports playing live FLV streams through 
     ...
         server {
             ...
-            location live {
+            location /live {
                 flv_live on;
             }
         }
@@ -17,7 +17,7 @@ If the players understand 'Transfer-Encoding: chunked;' HTTP header, 'chunked on
     ...
         server {
             ...
-            location live {
+            location /live {
                 flv_live on;
                 chunked on;
             }
