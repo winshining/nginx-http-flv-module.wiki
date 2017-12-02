@@ -1,5 +1,4 @@
-# HTTP-FLV module
-HTTP-FLV module is a HTTP module that supports playing live FLV streaming through HTTP. The following is an example of how to enable playing a HTTP live FLV stream:
+HTTP FLV module is a HTTP module that supports playing live FLV streaming through HTTP. The following is an example of how to enable playing a HTTP live FLV stream:
 
     http {
     ...
@@ -20,7 +19,7 @@ If the players understand 'Transfer-Encoding: chunked;' HTTP header, 'chunked on
             ...
             location live {
                 flv_live on;
-                ### chunked on;
+                chunked on;
             }
         }
     }
