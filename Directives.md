@@ -14,3 +14,6 @@
 ## HTTP Live FLV
 
 ### flv_live
+
+Syntax: flv_live on|off
+Context: location
