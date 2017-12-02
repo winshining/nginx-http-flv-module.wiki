@@ -68,8 +68,8 @@ The functionality of `server_name` directive is as same as in the `http` block.
 #### proxy_pass
 
 Syntax: `proxy_pass rtmp://host[:port/appInstance]`  
-Context: `application`
-Set the reverse proxy, the functionality of `reverse proxy` is similar as in the `http` block. However, it is very experimental now and it is not very practical in the real world. Suppose that reverse proxying 3000 streams with 2MB band width every stream, that will occupy about 6GB band width. Without redirection (so many players don't support the feature), the reverse proxy server will suffer both input and output load.
+Context: `application`  
+Set the reverse proxy, the functionality of `proxy_pass` is similar as in the `http` block. However, it is very experimental now and it is not very practical in the real world. Suppose that reverse proxying 3000 streams with every 2MB band width stream, that will occupy about 6GB band width. Without redirection (so many players don't support the feature), the reverse proxy server will suffer both input and output load.
 
     proxy_pass rtmp://localhost:1975/mytest;
 
