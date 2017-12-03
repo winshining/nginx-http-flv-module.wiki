@@ -27,7 +27,7 @@ Enable playing a live flv stream in this location.
 
 Syntax: `chunked on|off`  
 Context: `location`  
-Add `Transfer-Encoding: chunked` HTTP header when sending response to the player and enable chunked transmission, otherwise `Expires: -1` HTTP header is send. **Note** that not all players support HTTP chunked transmission.
+Add a `Transfer-Encoding: chunked` HTTP header when sending response to the player and enable HTTP chunked transmission, otherwise `Expires: -1` HTTP header is sent. **Note** that not all players support HTTP chunked transmission.
 
     location /live {
         flv_live on;
