@@ -17,7 +17,7 @@
 
 Syntax: `flv_live on|off`  
 Context: `location`  
-Enable playing live flv stream in this location.
+Enable playing a live flv stream in this location.
 
     location /live {
         flv_live on;
