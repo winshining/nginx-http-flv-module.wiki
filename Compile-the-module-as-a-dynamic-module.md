@@ -17,4 +17,4 @@ Load command:
 
     load_module modules/ngx_rtmp_module.so;
 
-In the above command, both absolute and relative directory is OK, the `modules` directory is where the module located in, the **default** value is `/usr/local/nginx/modules`. However, if a customized directory is specified when `configure` is executed, the directory will be located in where the `configure` specified.
+In the above command, both absolute and relative directory are OK, the `modules` directory is where the module located in, the **default** value is `/usr/local/nginx/modules`. However, if a customized directory is specified when `configure` is executed, the directory will be located in where the `configure` specified.
