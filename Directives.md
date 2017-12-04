@@ -5,7 +5,6 @@
     * [chunked](#chunked)
 * [GOP Cache](#gop-cache)
     * [gop_cache](#gop_cache)
-* [Pure Audio Threshold](#pure-audio-threshold)
     * [pure_audio_threshold](#pure_audio_threshold)
 * [Virtual Host](#virtual-host)
     * [server_name](#server_name)
@@ -46,7 +45,6 @@ Cache GOP(s) (Group Of Pictures) when a stream is being published, once a play i
         gop_cache on;
     }
 
-## Pure Audio Threshold
 #### pure_audio_threshold
 
 Syntax: `pure_audio_threshold value`  
