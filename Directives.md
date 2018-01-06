@@ -8,9 +8,6 @@
     * [pure_audio_threshold](#pure_audio_threshold)
 * [Virtual Host](#virtual-host)
     * [server_name](#server_name)
-* [Reverse Proxy](#reverse-proxy)
-    * [proxy_pass](#proxy_pass)
-    * [upstream](#upstream)
 ## HTTP Live FLV
 #### flv_live
 
@@ -61,27 +58,3 @@ Context: `server`
 The functionality of `server_name` directive is as same as in the `http` block.
 
     server_name prefix.domain.suffix;
-
-## Reverse Proxy
-#### proxy_pass
-
-Syntax: `proxy_pass rtmp://host[:port/appInstance]`  
-Context: `application`  
-Set the reverse proxy, the functionality of `proxy_pass` is similar as in the `http` block. However, it is very experimental now and it is not very practical in the real world. Suppose that reverse proxying 3000 streams with every stream has a 2MB band width, that will occupy about 6GB band width in all. Without the redirection (so many players don't support the feature), the reverse proxy server will suffer both input and output load.
-
-    proxy_pass rtmp://localhost:1975/mytest;
-
-or combined with `upstream`:
-
-    proxy_pass rtmp://backend;
-
-#### upstream
-
-Syntax: `upstream {...}`  
-Context: `rtmp`  
-Set upstream strategy for reverse proxy, now only round robin is supported.
-
-    upstream backend {
-        server localhost:1975;
-        server localhost:1985;
-    }
