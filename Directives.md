@@ -6,7 +6,7 @@
 * [GOP Cache](#gop-cache)
     * [gop_cache](#gop_cache)
     * [pure_audio_threshold](#pure_audio_threshold)
-* [Virtual Host](#virtual-host)
+* [Virtual Hosts](#virtual-hosts)
     * [server_name](#server_name)
 ## HTTP Live FLV
 #### flv_live
@@ -50,7 +50,7 @@ If none video packet has been received after `value` audio packet(s) is/are rece
 
     pure_audio_threshold 200;
 
-## Virtual Host
+## Virtual Hosts
 #### server_name
 
 Syntax: `server_name *.domain.suffix|prefix.domain.*|prefix.domain.suffix|regexp`  
