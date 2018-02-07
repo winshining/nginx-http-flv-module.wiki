@@ -8,10 +8,13 @@
     * [pure_audio_threshold](#pure_audio_threshold)
 * [Virtual Hosts](#virtual-hosts)
     * [server_name](#server_name)
+* [Log](#log)
+    * [log_interval](#log_interval)
 ## HTTP Live FLV
 #### flv_live
 
-Syntax: `flv_live on|off`  
+Syntax: `flv_live on|off`
+Default: `flv_live off`    
 Context: `location`  
 Enable playing a live flv stream in this location.
 
@@ -22,6 +25,7 @@ Enable playing a live flv stream in this location.
 #### chunked
 
 Syntax: `chunked on|off`  
+Default: `chunked off`  
 Context: `location`  
 Add a `Transfer-Encoding: chunked` HTTP header when sending response to the player and enable HTTP chunked transmission, otherwise `Expires: -1` HTTP header is sent. **Note** that not all players support HTTP chunked transmission.
 
@@ -34,6 +38,7 @@ Add a `Transfer-Encoding: chunked` HTTP header when sending response to the play
 #### gop_cache
 
 Syntax: `gop_cache on|off`  
+Default: `gop_cache off`  
 Context: `application`  
 Cache GOP(s) (Group Of Pictures) when a stream is being published, once a play is coming, send the cached GOP(s) at first. This decreases the time waiting for the first picture of a video to be displayed.
 
@@ -45,6 +50,7 @@ Cache GOP(s) (Group Of Pictures) when a stream is being published, once a play i
 #### pure_audio_threshold
 
 Syntax: `pure_audio_threshold value`  
+Default: `pure_audio_threshold 160`  
 Context: `rtmp, server, application`  
 If none video packet has been received after `value` audio packet(s) is/are received, the published stream is thought to be a pure audio stream.
 
@@ -58,3 +64,13 @@ Context: `server`
 The functionality of `server_name` directive is as same as in the `http` block.
 
     server_name prefix.domain.suffix;
+
+## Log
+#### log_interval
+
+Syntax: `log_interval time`  
+Default: `log_interval 0s`  
+Context: `rtmp, server, application`  
+Set the interval of output of log.
+
+    log_interval 10s;
