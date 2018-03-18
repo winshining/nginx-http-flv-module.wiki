@@ -11,7 +11,10 @@ HTTP FLV module is a HTTP module that supports playing live FLV streams through 
     }
 
 # HTTP Chunked Transmission
-If the players understand `Transfer-Encoding: chunked` HTTP header, `chunked on;` can be set in conf file to enable chunked transmission when responding to the players:
+##Note
+Old directive `chunke` is deprecated now.
+
+If the players understand `Transfer-Encoding: chunked` HTTP header, `chunked_transfer_encoding on;` can be set in conf file to enable chunked transmission when responding to the players:
 
     http {
     ...
@@ -19,9 +22,9 @@ If the players understand `Transfer-Encoding: chunked` HTTP header, `chunked on;
             ...
             location /live {
                 flv_live on;
-                chunked on;
+                chunked_transfer_encoding on;
             }
         }
     }
 
-If `chunked on;` is not set or `chunked off;` is set, the server sends a `Expires: -1` HTTP header to the players by default.
+If `chunked_transfer_encoding off;` is set, the server sends a `Connection: close` HTTP header to the players by default.
