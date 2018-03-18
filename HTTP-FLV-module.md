@@ -14,7 +14,7 @@ HTTP FLV module is a HTTP module that supports playing live FLV streams through 
 
 ### Note
 
-Old directive `chunke` is deprecated now.
+Old directive `chunked` is deprecated now.
 
 If the players understand `Transfer-Encoding: chunked` HTTP header, `chunked_transfer_encoding on;` can be set in conf file to enable chunked transmission when responding to the players:
 
