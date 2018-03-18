@@ -29,4 +29,6 @@ If the players understand `Transfer-Encoding: chunked` HTTP header, `chunked_tra
         }
     }
 
-If `chunked_transfer_encoding off;` is set, the server sends a `Connection: close` HTTP header to the players by default. **Note** that `chunked_transfer_encoding` is on by default for HTTP version 1.1 (HTTP/1.1).
+If `chunked_transfer_encoding off;` is set, the server sends a `Connection: close` HTTP header to the players by default.
+
+**Note** that `chunked_transfer_encoding` is open by default for HTTP version 1.1 (HTTP/1.1).
