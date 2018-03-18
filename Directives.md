@@ -20,12 +20,13 @@ Enable playing a live flv stream in this location.
         flv_live on;
     }
 
-#### chunked
+#### chunked (**deprecated**)
 
 Syntax: `chunked on|off`  
 Default: `chunked off`  
 Context: `location`  
 Add a `Transfer-Encoding: chunked` HTTP header when sending response to the player and enable HTTP chunked transmission, otherwise `Expires: -1` HTTP header is sent. **Note** that not all players support HTTP chunked transmission.
+Since the latest codes have become more and more compatible with HTTP modules Nginx supplies, the standard directive Nginx supports `chunked_transfer_encoding` replaces the feature `chunked` provides.
 
     location /live {
         flv_live on;
