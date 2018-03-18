@@ -8,13 +8,13 @@
     * [pure_audio_threshold](#pure_audio_threshold)
 * [Virtual Hosts](#virtual-hosts)
     * [server_name](#server_name)
-* [Nonstandard HTTP Headers](#nonstandard-http-headers)
+* [Add HTTP Headers](#add-http-headers)
     * [add_header](#add_header)
 ## HTTP Live FLV
 #### flv_live
 
-Syntax: `flv_live on|off`
-Default: `flv_live off`    
+Syntax: `flv_live on|off`  
+Default: `flv_live off`  
 Context: `location`  
 Enable playing a live flv stream in this location.
 
@@ -61,7 +61,7 @@ If none video packet has been received after `value` audio packet(s) is/are rece
 #### server_name
 
 Syntax: `server_name *.domain.suffix|prefix.domain.*|prefix.domain.suffix|regexp`  
-Default: `--`
+Default: `--`  
 Context: `server`  
 The functionality of `server_name` directive is as same as in the `http` block.
 
