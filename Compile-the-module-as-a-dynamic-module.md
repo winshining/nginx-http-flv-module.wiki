@@ -1,5 +1,5 @@
 # Prerequisites
-Nginx version must be **1.9.11** or later.
+Nginx version must be equal to or greater than **1.9.11**.
 # Build
 cd to NGINX source directory & run this:
 
