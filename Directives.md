@@ -82,6 +82,7 @@ Adds the specified field to a response header provided that the response code eq
 There could be several add_header directives. These directives are inherited from the previous level if and only if there are no add_header directives defined on the current level.
 
 If the always parameter is specified (1.7.5), the header field will be added regardless of the response code. 
+
     add_header 'Access-Control-Allow-Origin' '*';
     add_header 'Access-Control-Allow-Credentials' 'true';
 
@@ -92,6 +93,7 @@ Syntax: `on_connect url;`
 Default: `--`  
 Context: `rtmp, server`  
 Compatible with `on_connect` directive in nginx-rtmp-module, please refer to [on_connect in nginx-rtmp-module](https://github.com/arut/nginx-rtmp-module/wiki/Directives#on_connect).
+
     on_connect http://example.com/on_connect.php;
 
 #### on_play;
@@ -100,4 +102,5 @@ Syntax: `on_play url;`
 Default: `--`  
 Context: `rtmp, server, application`  
 Compatible with `on_play` directive in nginx-rtmp-module, please refer to [on_play in nginx-rtmp-module](https://github.com/arut/nginx-rtmp-module/wiki/Directives#on_play).
+
     on_play http://example.com/on_play.php;
