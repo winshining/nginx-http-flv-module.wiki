@@ -10,8 +10,9 @@ HTTP FLV module is a HTTP module that supports playing live FLV streams through 
         }
     }
 
-# HTTP Chunked Transmission
-##Note
+## HTTP Chunked Transmission
+
+### Note
 
 Old directive `chunke` is deprecated now.
 
