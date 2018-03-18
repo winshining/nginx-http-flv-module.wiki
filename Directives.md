@@ -10,6 +10,9 @@
     * [server_name](#server_name)
 * [Add HTTP Headers](#add-http-headers)
     * [add_header](#add_header)
+* [Notify](#notify)
+    * [on_connect](#on_connect)
+    * [on_play](#on_play)
 ## HTTP Live FLV
 #### flv_live
 
@@ -68,10 +71,10 @@ The functionality of `server_name` directive is as same as in the `http` block.
 
     server_name prefix.domain.suffix;
 
-## Nonstandard HTTP Headers
+## Add HTTP Headers
 #### add_header
 
-Syntax: `add_header` name value [always];  
+Syntax: `add_header name value [always];`  
 Default: `--`  
 Context: `http, server, location, if in location`  
 Adds the specified field to a response header provided that the response code equals 200, 201 (1.3.10), 204, 206, 301, 302, 303, 304, 307 (1.1.16, 1.0.13), or 308 (1.13.0). The value can contain variables.
@@ -81,3 +84,20 @@ There could be several add_header directives. These directives are inherited fro
 If the always parameter is specified (1.7.5), the header field will be added regardless of the response code. 
     add_header 'Access-Control-Allow-Origin' '*';
     add_header 'Access-Control-Allow-Credentials' 'true';
+
+## Notify
+#### on_connect
+
+Syntax: `on_connect url;`  
+Default: `--`  
+Context: `rtmp, server`  
+Compatible with `on_connect` directive in nginx-rtmp-module, please refer to [on_connect in nginx-rtmp-module](https://github.com/arut/nginx-rtmp-module/wiki/Directives#on_connect).
+    on_connect http://example.com/on_connect.php;
+
+#### on_play;
+
+Syntax: `on_play url;`  
+Default: `--`  
+Context: `rtmp, server, application`  
+Compatible with `on_play` directive in nginx-rtmp-module, please refer to [on_play in nginx-rtmp-module](https://github.com/arut/nginx-rtmp-module/wiki/Directives#on_play).
+    on_play http://example.com/on_play.php;
