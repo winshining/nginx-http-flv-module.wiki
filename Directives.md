@@ -45,6 +45,7 @@ Syntax: `gop_cache on|off`
 Default: `gop_cache off`  
 Context: `application`  
 Cache GOP(s) (Group Of Pictures) when a stream is being published, once a play is coming, send the cached GOP(s) at first. This decreases the time waiting for the first picture of a video to be displayed.
+
 **Note** that gop_cache will not function when a pull stream is played, since publish on the remote host is triggered after play is initialed, there is no GOP yet at that time.
 
     application myapp {
