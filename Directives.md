@@ -5,7 +5,6 @@
     * [chunked](#chunked)
 * [GOP Cache](#gop-cache)
     * [gop_cache](#gop_cache)
-    * [pure_audio_threshold](#pure_audio_threshold)
 * [Virtual Hosts](#virtual-hosts)
     * [server_name](#server_name)
 * [Add HTTP Headers](#add-http-headers)
@@ -51,15 +50,6 @@ Cache GOP(s) (Group Of Pictures) when a stream is being published, once a play i
         ...
         gop_cache on;
     }
-
-#### pure_audio_threshold
-
-Syntax: `pure_audio_threshold value`  
-Default: `pure_audio_threshold 160`  
-Context: `rtmp, server, application`  
-If none video packet has been received after `value` audio packet(s) is/are received, the published stream is thought to be a pure audio stream.
-
-    pure_audio_threshold 200;
 
 ## Virtual Hosts
 #### server_name
