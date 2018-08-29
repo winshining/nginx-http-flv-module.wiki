@@ -9,7 +9,7 @@ cd to NGINX source directory & run this:
 
 # The name of dynamic module
 
-    ngx_rtmp_module.so
+    ngx_http_flv_live_module.so
 
 # Load the dynamic module
 Nginx uses `load_module` command to load the dynamic modules and it **must** be located before some directives, in the **default** conf file that Nginx provides, it must be located before `events` directive.  
