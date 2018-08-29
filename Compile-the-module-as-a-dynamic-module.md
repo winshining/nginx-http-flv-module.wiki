@@ -15,6 +15,6 @@ cd to NGINX source directory & run this:
 Nginx uses `load_module` command to load the dynamic modules and it **must** be located before some directives, in the **default** conf file that Nginx provides, it must be located before `events` directive.  
 Load command:  
 
-    load_module modules/ngx_rtmp_module.so;
+    load_module modules/ngx_http_flv_live_module.so;
 
 In the above command, both absolute and relative directory are OK, the `modules` directory is where the module located in, the **default** value is `/usr/local/nginx/modules`. However, if a customized directory is specified when `configure` is executed, the directory will be located in where the `configure` specified.
