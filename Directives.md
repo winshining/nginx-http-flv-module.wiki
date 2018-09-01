@@ -35,7 +35,7 @@ Since the latest codes have become more and more compatible with HTTP modules Ng
 
     location /live {
         flv_live on;
-        chunked on;
+        chunked_transfer_encoding on;
     }
 
 ## Gop Cache
