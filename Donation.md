@@ -6,3 +6,4 @@ You can "buy me a coffee":
 
 or swipe the WeChat QR code:
 
+![reward_qrcode_winshining](https://raw.githubusercontent.com/wiki/winshining/nginx-http-flv-module/reward_qrcode_winshining.png)
