@@ -2,7 +2,7 @@
 ### This table is only for the new added directives in this module, for details of other directives, please refer to [nginx-rtmp-module directives](https://github.com/arut/nginx-rtmp-module/wiki/Directives).
 * [HTTP Live FLV](#http-live-flv)
     * [flv_live](#flv_live)
-    * [chunked](#chunked)
+    * [chunked_transfer_encoding](#chunked_transfer_encoding)
 * [GOP Cache](#gop-cache)
     * [gop_cache](#gop_cache)
 * [Virtual Hosts](#virtual-hosts)
@@ -24,14 +24,14 @@ Enable playing a live flv stream in this location.
         flv_live on;
     }
 
-#### chunked (deprecated)
+#### chunked_transfer_encoding
 
-Syntax: `chunked on|off`  
-Default: `chunked off`  
+Syntax: `chunked_transfer_encoding on|off`  
+Default: `chunked_transfer_encoding off`  
 Context: `location`  
 Add a `Transfer-Encoding: chunked` HTTP header when sending response to the player and enable HTTP chunked transmission, otherwise `Expires: -1` HTTP header is sent. **Note** that not all players support HTTP chunked transmission.
 
-Since the latest codes have become more and more compatible with HTTP modules Nginx supplies, the standard directive Nginx supports `chunked_transfer_encoding` replaces the feature `chunked` provides.
+Since the latest codes have become more and more compatible with HTTP modules Nginx supplies, the standard directive `chunked_transfer_encoding` Nginx supports replaces the feature `chunked` provides.
 
     location /live {
         flv_live on;
