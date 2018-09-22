@@ -12,6 +12,7 @@
 * [Notify](#notify)
     * [on_connect](#on_connect)
     * [on_play](#on_play)
+    * [notify_no_resolve](#notify_no_resolve)
 ## HTTP Live FLV
 #### flv_live
 
@@ -88,7 +89,7 @@ Compatible with `on_connect` directive in nginx-rtmp-module, please refer to [on
 
     on_connect http://example.com/on_connect.php;
 
-#### on_play;
+#### on_play
 
 Syntax: `on_play url;`  
 Default: `--`  
@@ -96,3 +97,10 @@ Context: `rtmp, server, application`
 Compatible with `on_play` directive in nginx-rtmp-module, please refer to [on_play in nginx-rtmp-module](https://github.com/arut/nginx-rtmp-module/wiki/Directives#on_play).
 
     on_play http://example.com/on_play.php;
+
+#### notify_no_resolve
+
+Syntax: `notify_no_resolve on|off`  
+Default: `notify_no_resolve on`  
+Context: `rtmp, server, application`  
+Used to control the action taken by Nginx for notifications. The interface `getaddrinfo` used to resolve the domain names is blocking, it may cost so much time to get the IPs from the DNS servers and that is *UNACCEPTABLE* for Nginx addressing thousands connections, so unless you can resolve the domain names very quickly, it is better to set it as `on` and use IPs instead of domain names in `on_connect`, `on_play` and so on. 
