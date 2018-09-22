@@ -103,4 +103,6 @@ Compatible with `on_play` directive in nginx-rtmp-module, please refer to [on_pl
 Syntax: `notify_no_resolve on|off`  
 Default: `notify_no_resolve on`  
 Context: `rtmp, server, application`  
-Used to control the action taken by Nginx for notifications. The interface `getaddrinfo` used to resolve the domain names is blocking, it may cost so much time to get the IPs from the DNS servers and that is *UNACCEPTABLE* for Nginx addressing thousands connections, so unless you can resolve the domain names very quickly, it is better to set it as `on` and use IPs instead of domain names in `on_connect`, `on_play` and so on. 
+Used to control the action taken by Nginx for notifications. The interface `getaddrinfo` used to resolve the domain names is blocking, it may cost so much time to get the IPs from the DNS servers and that is **UNACCEPTABLE** for Nginx addressing thousands connections, so unless you can resolve the domain names very quickly, it is better to set it as `on` and use IPs instead of domain names in `on_connect`, `on_play` and so on. 
+
+    notify_no_resolve off;
