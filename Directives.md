@@ -13,6 +13,9 @@
     * [on_connect](#on_connect)
     * [on_play](#on_play)
     * [notify_no_resolve](#notify_no_resolve)
+* [Log](#log)
+    * [log_interval](#log_interval)
+    * [log_size](#log_size)
 ## HTTP Live FLV
 #### flv_live
 
@@ -106,3 +109,22 @@ Context: `rtmp, server, application`
 Used to control the action taken by Nginx for notifications. The interface `getaddrinfo` used to resolve the domain names is blocking, it may cost so much time to get the IPs from the DNS servers and that is **UNACCEPTABLE** for Nginx addressing thousands connections, so unless you can resolve the domain names very quickly, it is better to set it as `on` and use IPs instead of domain names in `on_connect`, `on_play` and so on. 
 
     notify_no_resolve off;
+
+## Log
+#### log_interval
+
+Syntax: `log_interval 5s`  
+Default: `log_interval 0s`  
+Context: `rtmp, server, application`  
+Interval used by log module to log in access.log. [nginx-http-flv-module](https://github.com/winshining/nginx-http-flv) logs only access information after connections is closed by default, so we can not get the information of connections especially when `error_log` is set as `error` until the connections is closed. It is a useful directive for debug. **Note** that 0s means that timing log is off.
+
+    log_interval 5s;
+
+#### log_size
+
+Syntax: `log_size 128K`  
+Default: `log_size 1m`  
+Context: `rtmp, server, application`  
+Buffer size used by log module to log in access.log. **Note** that 0 or negative value is invalid.
+
+    log_size 1m;
